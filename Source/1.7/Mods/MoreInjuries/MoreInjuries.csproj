@@ -1,0 +1,59 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>RPD_MoreInjuries</AssemblyName>
+    <RootNamespace>Maux36.RimPsyche.Disposition.MoreInjuries</RootNamespace>
+    <LangVersion>12.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Debug'">
+    <DebugType>none</DebugType>
+    <OutputPath>..\..\..\..\Mods\MoreInjuries\1.7\Assemblies\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>pdbonly</DebugType>
+    <OutputPath>bin\Release\</OutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>..\..\..\..\..\..\Assembly-CSharp.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="MoreInjuries">
+      <HintPath>..\..\..\..\..\..\..\..\workshop\content\294100\3348840185\1.6\Assemblies\MoreInjuries.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="RimPsyche">
+      <HintPath>..\..\..\..\..\DEV_Rimpsyche\1.7\Assemblies\RimPsyche.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Rimpsyche_Disposition">
+      <HintPath>..\..\..\..\1.7\Assemblies\Rimpsyche_Disposition.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>..\..\..\..\..\..\UnityStubs.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Publicize Include="MoreInjuries" MemberPattern="MoreInjuries\.MoreInjuriesSettings\..*" />
+  </ItemGroup>
+
+</Project>
