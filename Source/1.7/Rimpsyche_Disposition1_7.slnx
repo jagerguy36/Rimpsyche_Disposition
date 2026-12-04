@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Rimpsyche_Disposition.csproj" />
+  <Project Path="Mods/CombatExtended/CombatExtended.csproj" />
+  <Project Path="Mods/Ideology/Ideology.csproj" />
+  <Project Path="Mods/MoreInjuries/MoreInjuries.csproj" />
+</Solution>

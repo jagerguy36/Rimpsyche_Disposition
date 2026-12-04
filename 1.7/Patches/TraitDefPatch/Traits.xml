@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Nerves"]/degreeDatas/li[degree=2]/statOffsets/MentalBreakThreshold</xpath>
+    <value>
+      <MentalBreakThreshold>-0.10</MentalBreakThreshold>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Nerves"]/degreeDatas/li[degree=1]/statOffsets/MentalBreakThreshold</xpath>
+    <value>
+      <MentalBreakThreshold>-0.04</MentalBreakThreshold>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Nerves"]/degreeDatas/li[degree=-1]/statOffsets/MentalBreakThreshold</xpath>
+    <value>
+      <MentalBreakThreshold>0.03</MentalBreakThreshold>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Nerves"]/degreeDatas/li[degree=-2]/statOffsets/MentalBreakThreshold</xpath>
+    <value>
+      <MentalBreakThreshold>0.08</MentalBreakThreshold>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TraitDef[defName="Neurotic"]/degreeDatas/li[degree=1]/statOffsets/MentalBreakThreshold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/TraitDef[defName="Neurotic"]/degreeDatas/li[degree=1]/statOffsets/MentalBreakThreshold</xpath>
+        <value>
+          <MentalBreakThreshold>0.03</MentalBreakThreshold>
+        </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/TraitDef[defName="Neurotic"]/degreeDatas/li[degree=2]/statOffsets/MentalBreakThreshold</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/TraitDef[defName="Neurotic"]/degreeDatas/li[degree=2]/statOffsets/MentalBreakThreshold</xpath>
+        <value>
+          <MentalBreakThreshold>0.08</MentalBreakThreshold>
+        </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Industriousness"]/degreeDatas/li[degree=2]/statOffsets/WorkSpeedGlobal</xpath>
+    <value>
+      <WorkSpeedGlobal>0.20</WorkSpeedGlobal>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Industriousness"]/degreeDatas/li[degree=1]/statOffsets/WorkSpeedGlobal</xpath>
+    <value>
+      <WorkSpeedGlobal>0.10</WorkSpeedGlobal>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Industriousness"]/degreeDatas/li[degree=-1]/statOffsets/WorkSpeedGlobal</xpath>
+    <value>
+      <WorkSpeedGlobal>-0.10</WorkSpeedGlobal>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Industriousness"]/degreeDatas/li[degree=-2]/statOffsets/WorkSpeedGlobal</xpath>
+    <value>
+      <WorkSpeedGlobal>-0.20</WorkSpeedGlobal>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="Wimp"]/degreeDatas/li/statOffsets/PainShockThreshold</xpath>
+    <value>
+      <PainShockThreshold>-0.40</PainShockThreshold>
+    </value>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/TraitDef[defName="ShootingAccuracy"]/degreeDatas/li[degree=1]/statOffsets/AimingDelayFactor</xpath>
+      <value>
+        <AimingDelayFactor>0.15</AimingDelayFactor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/TraitDef[defName="ShootingAccuracy"]/degreeDatas/li[degree=1]/statOffsets/ShootingAccuracyPawn</xpath>
+      <value>
+        <ShootingAccuracyPawn>3</ShootingAccuracyPawn>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/TraitDef[defName="ShootingAccuracy"]/degreeDatas/li[degree=-1]/statOffsets/AimingDelayFactor</xpath>
+      <value>
+        <AimingDelayFactor>-0.4</AimingDelayFactor>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Combat Extended</li>
+    </mods>
+    <nomatch Class="PatchOperationReplace">
+      <xpath>Defs/TraitDef[defName="ShootingAccuracy"]/degreeDatas/li[degree=-1]/statOffsets/ShootingAccuracyPawn</xpath>
+      <value>
+        <ShootingAccuracyPawn>-3</ShootingAccuracyPawn>
+      </value>
+    </nomatch>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/TraitDef[defName="TooSmart"]/degreeDatas/li/statOffsets/MentalBreakThreshold</xpath>
+    <value>
+      <MentalBreakThreshold>0.05</MentalBreakThreshold>
+    </value>
+  </Operation>
+</Patch>
