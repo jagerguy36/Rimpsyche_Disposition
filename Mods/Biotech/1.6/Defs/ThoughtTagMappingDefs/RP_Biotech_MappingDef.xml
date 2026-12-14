@@ -92,8 +92,6 @@
         <tag>Tag_Needy</tag>
         <defNames>
           <li>HemogenCraving</li>
-          <li>NeedLearning</li>
-          <li>NeedPlay</li>
         </defNames>
       </li>
       <li>
@@ -103,5 +101,27 @@
         </defNames>
       </li>
     </thoughtMaps>
+    <stageThoughtMaps>
+      <li>
+        <defName>NeedLearning</defName>
+        <stageTags>
+          <li>Tag_Needy</li>
+          <li>Tag_Needy</li>
+          <li>Tag_Needy</li>
+          <li>Tag_Affluence</li>
+          <li>Tag_Affluence</li>
+        </stageTags>
+      </li>
+      <li>
+        <defName>NeedPlay</defName>
+        <stageTags>
+          <li>Tag_Needy</li>
+          <li>Tag_Needy</li>
+          <li>Tag_Needy</li>
+          <li>Tag_Affluence</li>
+          <li>Tag_Affluence</li>
+        </stageTags>
+      </li>
+    </stageThoughtMaps>
   </Maux36.RimPsyche.Disposition.ThoughtTagMappingDef>
 </Defs>
