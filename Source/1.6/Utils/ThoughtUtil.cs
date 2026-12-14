@@ -126,7 +126,12 @@ namespace Maux36.RimPsyche.Disposition
                 if (thoughtDef != null)
                 {
                     //Log.Message($"Tagging ThoughDef: {thoughtDef.defName}");
-                    targetDb[(0 << 16) | thoughtDef.shortHash] = value;
+                    //Same tag for every stage
+                    int stageCount = thoughtDef.stages?.Count ?? 0;
+                    for (int i = 0; i < stageCount; i++)
+                    {
+                        targetDb[(i << 16) | thoughtDef.shortHash] = value;
+                    }
                 }
                 else
                 {
